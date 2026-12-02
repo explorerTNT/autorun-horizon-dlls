@@ -7,8 +7,8 @@ import shutil
 import struct
 import subprocess
 
-VERSION = '2609'
-REVISION = '395b132f346b1a45def246d10c52245edba1ef02'
+VERSION = '2611.1'
+REVISION = '4f9c1f1e36443d22d7655477e34f51b95b685bf1'
 DLLS = {'libarm64ecfex.dll': 'arm64ec', 'libwow64fex.dll': 'arm64'}
 # The runtime side of the FEX ABI stays with the runtime, in Autorun.
 from autorun import horizon_wine as HORIZON_WINE
